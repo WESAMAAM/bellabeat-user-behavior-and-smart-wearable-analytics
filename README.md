@@ -1,6 +1,8 @@
 # Bellabeat User Behavior & Smart Wearable Analytics
 This analysis is an optional Capstone project from the Google Data Analytics Professional Certificate on Coursera.
 
+![](edia/bellabeat.png)
+
 ## Background:
 Bellabeat is a high-tech manufacturer of beautifully designed health-focused smart products for women since 2013. Inspiring and empowering women with knowledge about their own health and habits, Bellabeat has grown rapidly and quickly positioned itself as a tech-driven wellness company for females.
 
