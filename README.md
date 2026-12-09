@@ -1,3 +1,4 @@
+# Bellabeat User Behavior & Smart Wearable Analytics
 This analysis is an optional Capstone project from the Google Data Analytics Professional Certificate on Coursera.
 
 ## Background:
