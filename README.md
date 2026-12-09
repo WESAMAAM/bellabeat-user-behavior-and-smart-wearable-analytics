@@ -14,9 +14,11 @@ Analyze FitBit Fitness Tracker App data to gain insights into how consumers are 
 * How could these trends apply to Bellabeat customers?
 * How could these trends help influence Bellabeat marketing strategy?
 
-## Tools:
-* **Data Cleaning, Transformation & Analysis:** Python (Pandas, NumPy), SQL / Google BigQuery
+## Tools & Project Architecture:
+* **Data Cleaning, Transformation & Analysis:** Python (Pandas, NumPy), Google BigQuery
 * **Data Visualisation & Reporting:** Python (Matplotlib, Seaborn), Google Colab, Dashboard & Case Study
+
+![](media/Project%20Architecture.jpeg)
 
 ## Data Set:
 The data set is publicly available on Kaggle (FitBit Fitness Tracker Data).
