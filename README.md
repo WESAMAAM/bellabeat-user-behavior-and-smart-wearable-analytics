@@ -21,4 +21,4 @@ Analyze FitBit Fitness Tracker App data to gain insights into how consumers are 
 ![](media/Project%20Architecture.jpeg)
 
 ## Data Set:
-The data set is publicly available on Kaggle (FitBit Fitness Tracker Data).
+The data set is publicly available on Kaggle ([FitBit Fitness Tracker Data](https://www.kaggle.com/datasets/arashnic/fitbit)).
