@@ -24,7 +24,7 @@ Analyze FitBit Fitness Tracker App data to gain insights into how consumers are 
 
 ## Tools & Project Architecture:
 * **Data Cleaning, Transformation & Analysis:** Python (Pandas, NumPy), Google BigQuery
-* **Data Visualisation & Reporting:** Python (Matplotlib, Seaborn), Google Colab, Dashboard & Case Study
+* **Data Visualisation & Reporting:** Python (Matplotlib, Seaborn), Google Colab, looker Dashboard & Case Study
 
 ![](media/Project%20Architecture.jpeg)
 
