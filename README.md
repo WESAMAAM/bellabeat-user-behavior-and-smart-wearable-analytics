@@ -1,3 +1,9 @@
+- **Data Prep & EDA:** Cleaned and analyzed 9 BigQuery Fitbit datasets (33 users) covering activity, sleep, heart rate, and weight behavior using Python (NumPy, Pandas, Matplotlib, Seaborn) and Google Colab to evaluate data completeness and user tracking patterns.
+
+- **Insights & Visualization:** Identified daily, weekly, and hourly activity and calorie trends alongside sedentary time and manual vs. automatic logging behavior, presenting findings via a Looker Studio dashboard.
+
+- **Business Impact:** Translated analytical findings into actionable user engagement and marketing recommendations tailored to Bellabeat's wellness products.
+
 # Bellabeat User Behavior & Smart Wearable Analytics
 This [case study analysis](https://github.com/WESAMAAM/Bellabeat-User-Behavior-and-Smart-Wearable-Analytics/blob/main/Bellabeat%20User%20Behavior%20%26%20Smart%20Wearable%20Analytics%20Case%20Study.ipynb) and [dashborad](https://datastudio.google.com/reporting/46347d78-123e-4e04-8799-480baf3ae6e0) are an optional Capstone project from the Google Data Analytics Professional Certificate on Coursera.
 
