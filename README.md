@@ -1,6 +1,6 @@
-- **Data Prep & EDA:** Cleaned and analyzed 9 BigQuery Fitbit datasets (33 users) covering activity, sleep, heart rate, and weight behavior using Python (NumPy, Pandas, Matplotlib, Seaborn) and Google Colab to evaluate data completeness and user tracking patterns.
+- **Data Prep & EDA:** Cleaned and analyzed **`9`** **`BigQuery`** Fitbit datasets (**`33`** users) covering activity, sleep, heart rate, and weight behavior using **`Python`** (**`NumPy`**, **`Pandas`**, **`Matplotlib`**, **`Seaborn`**) and **`Google Colab`** to evaluate data completeness and user tracking patterns.
 
-- **Insights & Visualization:** Identified daily, weekly, and hourly activity and calorie trends alongside sedentary time and manual vs. automatic logging behavior, presenting findings via a Looker Studio dashboard.
+- **Insights & Visualization:** Identified daily, weekly, and hourly activity and calorie trends alongside sedentary time and manual vs. automatic logging behavior, presenting findings via a **`Looker Studio`** dashboard.
 
 - **Business Impact:** Translated analytical findings into actionable user engagement and marketing recommendations tailored to Bellabeat's wellness products.
 
