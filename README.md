@@ -4,7 +4,7 @@
 
 - **Business Impact:** Translated analytical findings into actionable user engagement and marketing recommendations tailored to Bellabeat's wellness products.
 
-# 🏃‍♀️ Bellabeat User Behavior & Smart Wearable Analytics
+# 💪 Bellabeat User Behavior & Smart Wearable Analytics
 The [case study analysis](https://github.com/WESAMAAM/Bellabeat-User-Behavior-and-Smart-Wearable-Analytics/blob/main/Bellabeat%20User%20Behavior%20%26%20Smart%20Wearable%20Analytics%20Case%20Study.ipynb) and [dashborad](https://datastudio.google.com/reporting/46347d78-123e-4e04-8799-480baf3ae6e0) are an optional Capstone project from the Google Data Analytics Professional Certificate on Coursera.
 
 ![](media/bellabeat.png)
