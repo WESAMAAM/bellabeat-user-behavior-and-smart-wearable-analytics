@@ -1,4 +1,4 @@
-- **Data Prep & EDA:** Cleaned and analyzed `9` Fitbit datasets (`33` users) useing `BigQuery`, covering activity, sleep, heart rate, and weight behavior using `Python` (`NumPy`, `Pandas`, `Matplotlib`, `Seaborn`) and `Google Colab` to evaluate data completeness and user tracking patterns.
+- **Data Prep & EDA:** Cleaned and analyzed `9` Fitbit datasets (`33` users) using `BigQuery`, covering activity, sleep, heart rate, and weight behavior using `Python` (`NumPy`, `Pandas`, `Matplotlib`, `Seaborn`) and `Google Colab` to evaluate data completeness and user tracking patterns.
 
 - **Insights & Visualization:** Identified daily, weekly, and hourly activity and calorie trends alongside sedentary time and manual vs. automatic logging behavior, presenting findings via a `Looker Studio` dashboard.
 
@@ -24,7 +24,7 @@ Analyze FitBit Fitness Tracker App data to gain insights into how consumers are 
 
 ## Tools & Project Architecture:
 * **Data Cleaning, Transformation & Analysis:** Python (Pandas, NumPy), Google BigQuery
-* **Data Visualisation & Reporting:** Python (Matplotlib, Seaborn), Google Colab, Looker Dashboard & Case Study
+* **Data Visualization & Reporting:** Python (Matplotlib, Seaborn), Google Colab, Looker Dashboard & Case Study
 
 ![](media/Project%20Architecture.jpeg)
 
